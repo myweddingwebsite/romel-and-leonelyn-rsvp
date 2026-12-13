@@ -628,6 +628,18 @@
     .tagline-band, .deadline-band { background: linear-gradient(115deg, #E8D6C3 0%, #F7F1E9 30%, #D9BFA5 62%, #B88A6C 100%) !important; border-color: rgba(122,74,56,0.25) !important; }
     .tagline-text, .tagline-text strong, .deadline-label, .deadline-date { color: #3E261D !important; }
     .ff svg { filter: drop-shadow(0 0 1px rgba(107,58,46,0.35)); }
+
+    /* couple photo above the header */
+    .couple-photo { position: relative; z-index: 2; border-bottom: 2px solid rgba(201,162,126,0.55); }
+
+    /* time, place & venue QR under the date */
+    .event-details { margin: 14px 0 0; text-align: center; color: #4A2E24; }
+    .event-time { font-family: 'Lora', serif; font-size: clamp(15px, 3.4vw, 17px); font-weight: 600; letter-spacing: 0.14em; color: #7A4A38; margin: 0 0 8px; }
+    .event-place { font-family: 'Lora', serif; font-size: clamp(13px, 3vw, 15px); font-weight: 500; line-height: 1.55; margin: 0; }
+    .event-label { display: block; font-family: 'Cormorant Garamond', serif; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: #A8846C; margin-bottom: 2px; }
+    .venue-qr { display: inline-block; margin: 16px auto 4px; text-decoration: none; }
+    .venue-qr img { display: block; width: 128px; height: 128px; margin: 0 auto; padding: 8px; background: #FFFFFF; border: 1px solid rgba(122,74,56,0.3); border-radius: 6px; }
+    .venue-qr-label { display: block; margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 11px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: #A8846C; }
 </style>
 </head>
 <body>
@@ -642,6 +654,8 @@
       <div class="card-ib1"></div>
       <div class="falling-flowers" aria-hidden="true"></div>
 
+      <img class="header-img couple-photo" src="/couple.jpg" alt="Mel &amp; Lhen" width="884" height="940"/>
+
       <div class="card-header">
         <p class="grace grace-caps">THE WEDDING OF</p>
         <div class="names-line">
@@ -655,6 +669,14 @@
           <span class="db-bar"></span>
           <span class="db-side">Thursday</span>
         </div>
+        <div class="event-details">
+          <p class="event-time">4:00 PM</p>
+          <p class="event-place"><span class="event-label">Place</span>Vikings Luxury Buffet, SM Jazz Mall Makati<br/>(Function Room 1)</p>
+        </div>
+        <a class="venue-qr" href="https://www.google.com/maps/dir/?api=1&amp;destination=Vikings+Luxury+Buffet%2C+SM+Jazz+Mall%2C+Metropolitan+Avenue%2C+Makati+City%2C+Philippines&amp;travelmode=driving" target="_blank" rel="noopener">
+          <img src="/location-qr.png" alt="QR code: directions to Vikings Luxury Buffet, SM Jazz Mall Makati" width="924" height="924"/>
+          <span class="venue-qr-label">Scan or tap for directions</span>
+        </a>
         <div class="names-rule">
           <div class="names-rule-line-l"></div>
           <div class="names-rule-dot"></div>
